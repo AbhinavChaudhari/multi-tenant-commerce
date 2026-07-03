@@ -1,7 +1,7 @@
-packages:
-  - apps/*
-  - packages/*
-  - tooling/*
 allowBuilds:
   sharp: true
   unrs-resolver: true
+packages:
+  - "apps/*"
+  - "packages/*"
+  - "tooling/*"
