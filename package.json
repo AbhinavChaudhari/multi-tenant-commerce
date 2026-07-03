@@ -1,7 +1,9 @@
 {
   "name": "multi-tenant-commerce",
+  "version": "1.0.0",
   "private": true,
-  "packageManager": "pnpm@10",
+  "description": "",
+  "main": "index.js",
   "scripts": {
     "dev": "turbo dev",
     "build": "turbo build",
@@ -10,7 +12,18 @@
     "test": "turbo test",
     "clean": "turbo clean"
   },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.9.0",
+      "onFail": "download"
+    }
+  },
   "devDependencies": {
     "turbo": "^2"
-  }
+  },
+  "type": "module"
 }
